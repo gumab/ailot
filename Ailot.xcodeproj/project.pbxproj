@@ -16,6 +16,7 @@
 		5172906F3E1F357466AA1215 /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = 2EC311A6E987E373947831F5 /* SwiftTerm */; };
 		6D01267BEF43773E69F79B38 /* CitadelSendable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85748A5DD8B55CB3C7203FC1 /* CitadelSendable.swift */; };
 		73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */; };
+		79527B66B563372F69A263B5 /* Snippet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F01BD178A2E00196DDCC539 /* Snippet.swift */; };
 		85FD8236B9BE7DEDA42840C1 /* TmuxTerminalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */; };
 		9CAA60BE1DD88B3BE0393DA9 /* AilotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15B368B25894C2C563745168 /* AilotApp.swift */; };
 		9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */; };
@@ -31,6 +32,7 @@
 		04602557D219403E74BBF61D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		15B368B25894C2C563745168 /* AilotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AilotApp.swift; sourceTree = "<group>"; };
 		1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxTerminalView.swift; sourceTree = "<group>"; };
+		1F01BD178A2E00196DDCC539 /* Snippet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snippet.swift; sourceTree = "<group>"; };
 		338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConnectionView.swift; sourceTree = "<group>"; };
 		3D50A1C2E42FF3C2279CDFF7 /* ServerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerProfile.swift; sourceTree = "<group>"; };
 		432D476AAAB9027F0EBB7078 /* TmuxService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxService.swift; sourceTree = "<group>"; };
@@ -65,6 +67,7 @@
 			isa = PBXGroup;
 			children = (
 				3D50A1C2E42FF3C2279CDFF7 /* ServerProfile.swift */,
+				1F01BD178A2E00196DDCC539 /* Snippet.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -245,6 +248,7 @@
 				EAECA49CFC10428219856EB5 /* ServerFormView.swift in Sources */,
 				3794FC00A48CD13A730C2078 /* ServerListView.swift in Sources */,
 				FA0D4D696FD6689294C4D38D /* ServerProfile.swift in Sources */,
+				79527B66B563372F69A263B5 /* Snippet.swift in Sources */,
 				73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */,
 				4E3043C0D8C41890C4552467 /* TmuxService.swift in Sources */,
 				48B20B3CFEC7BE8D9CDF88DA /* TmuxSessionListView.swift in Sources */,

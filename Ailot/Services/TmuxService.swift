@@ -111,13 +111,14 @@ final class TmuxTerminalSession: ObservableObject {
     // MARK: - Special Keys
 
     enum SpecialKey {
-        case escape, ctrlC, ctrlD, arrowUp, arrowDown, arrowLeft, arrowRight, enter, tab
+        case escape, ctrlC, ctrlD, ctrlZ, arrowUp, arrowDown, arrowLeft, arrowRight, enter, tab
 
         var bytes: [UInt8] {
             switch self {
             case .escape:     return [0x1B]
             case .ctrlC:      return [0x03]
             case .ctrlD:      return [0x04]
+            case .ctrlZ:      return [0x1A]
             case .arrowUp:    return [0x1B, 0x5B, 0x41]
             case .arrowDown:  return [0x1B, 0x5B, 0x42]
             case .arrowRight: return [0x1B, 0x5B, 0x43]

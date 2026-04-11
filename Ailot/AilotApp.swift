@@ -7,6 +7,6 @@ struct AilotApp: App {
         WindowGroup {
             ContentView()
         }
-        .modelContainer(for: ServerProfile.self)
+        .modelContainer(for: [ServerProfile.self, Snippet.self])
     }
 }

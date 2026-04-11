@@ -39,7 +39,7 @@ struct TmuxSessionListView: View {
         }
         .fullScreenCover(isPresented: $showTerminal) {
             if let session = activeSession {
-                TmuxTerminalView(session: session)
+                ChatView(session: session)
             }
         }
     }

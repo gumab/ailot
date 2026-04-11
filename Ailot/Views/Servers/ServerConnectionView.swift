@@ -7,6 +7,8 @@ struct ServerConnectionView: View {
 
     let profile: ServerProfile
 
+    @State private var showTmuxSessions = false
+
     var body: some View {
         NavigationStack {
             VStack(spacing: 32) {
@@ -29,10 +31,27 @@ struct ServerConnectionView: View {
 
                 Spacer()
 
-                // 액션 버튼
-                actionButton
-                    .padding(.horizontal)
-                    .padding(.bottom, 32)
+                // 액션 버튼들
+                VStack(spacing: 12) {
+                    // 연결됐을 때만 터미널 열기 버튼 표시
+                    if sshService.connectionState == .connected, let client = sshService.client {
+                        NavigationLink {
+                            TmuxSessionListView(
+                                client: client,
+                                profileName: profile.name
+                            )
+                        } label: {
+                            Label("터미널 열기", systemImage: "terminal.fill")
+                                .frame(maxWidth: .infinity)
+                        }
+                        .buttonStyle(.borderedProminent)
+                        .controlSize(.large)
+                    }
+
+                    actionButton
+                }
+                .padding(.horizontal)
+                .padding(.bottom, 32)
             }
             .navigationTitle("연결")
             .navigationBarTitleDisplayMode(.inline)

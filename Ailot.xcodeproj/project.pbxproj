@@ -14,6 +14,7 @@
 		48B20B3CFEC7BE8D9CDF88DA /* TmuxSessionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */; };
 		4E3043C0D8C41890C4552467 /* TmuxService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432D476AAAB9027F0EBB7078 /* TmuxService.swift */; };
 		5172906F3E1F357466AA1215 /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = 2EC311A6E987E373947831F5 /* SwiftTerm */; };
+		5DB5B28FCCC96A12BDFEB2DC /* SlashCommandPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B5DC4DD72EC38E6C1E619B /* SlashCommandPalette.swift */; };
 		6D01267BEF43773E69F79B38 /* CitadelSendable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85748A5DD8B55CB3C7203FC1 /* CitadelSendable.swift */; };
 		73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */; };
 		79527B66B563372F69A263B5 /* Snippet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F01BD178A2E00196DDCC539 /* Snippet.swift */; };
@@ -22,6 +23,7 @@
 		9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */; };
 		A4385D15DE92E29C40C41F01 /* ANSIStripper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB99320AE8C067736F4575B /* ANSIStripper.swift */; };
 		CAF59641FB264ADF3D7DDB24 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F729D2E9093A28FF95940E3 /* ContentView.swift */; };
+		D57254A712E9F497F78ADB2D /* CustomCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = C668B5F8E0978B611747FDF6 /* CustomCommand.swift */; };
 		DBBD40D0A01ACE0B4A428C3D /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FDAA01724018C7CC90886EC /* KeychainService.swift */; };
 		EAECA49CFC10428219856EB5 /* ServerFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50544110148D95544C929645 /* ServerFormView.swift */; };
 		F7FFE932732514BA515ABCC6 /* SSHConnectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792EBAD67C38AC6EC9B71864 /* SSHConnectionService.swift */; };
@@ -38,6 +40,7 @@
 		432D476AAAB9027F0EBB7078 /* TmuxService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxService.swift; sourceTree = "<group>"; };
 		4E3FBB06EF1B88A0D0D92124 /* ServerListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerListView.swift; sourceTree = "<group>"; };
 		50544110148D95544C929645 /* ServerFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerFormView.swift; sourceTree = "<group>"; };
+		55B5DC4DD72EC38E6C1E619B /* SlashCommandPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlashCommandPalette.swift; sourceTree = "<group>"; };
 		6C5F935A8CD02EE78FAC13FF /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
 		6E8F699ED33B9ABF9B4CB556 /* Ailot.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Ailot.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		792EBAD67C38AC6EC9B71864 /* SSHConnectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConnectionService.swift; sourceTree = "<group>"; };
@@ -48,6 +51,7 @@
 		90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftTermView.swift; sourceTree = "<group>"; };
 		A144F04A37ED36F9762FE305 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxSessionListView.swift; sourceTree = "<group>"; };
+		C668B5F8E0978B611747FDF6 /* CustomCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCommand.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -66,6 +70,7 @@
 		1F68F9D01052827B09AA828B /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				C668B5F8E0978B611747FDF6 /* CustomCommand.swift */,
 				3D50A1C2E42FF3C2279CDFF7 /* ServerProfile.swift */,
 				1F01BD178A2E00196DDCC539 /* Snippet.swift */,
 			);
@@ -138,6 +143,7 @@
 			isa = PBXGroup;
 			children = (
 				49C23EB03E4F47B72B7A7E02 /* Chat */,
+				F5AB05B707665489FAE61C5C /* Commands */,
 				586E89C9FE7914D36B99109D /* Servers */,
 				5C5809342ED924EB27E70FFF /* Tmux */,
 			);
@@ -150,6 +156,14 @@
 				6E8F699ED33B9ABF9B4CB556 /* Ailot.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		F5AB05B707665489FAE61C5C /* Commands */ = {
+			isa = PBXGroup;
+			children = (
+				55B5DC4DD72EC38E6C1E619B /* SlashCommandPalette.swift */,
+			);
+			path = Commands;
 			sourceTree = "<group>";
 		};
 		F9B7541BD3ECF5B8917AC3AA /* Extensions */ = {
@@ -242,12 +256,14 @@
 				0A707BF35140400725D4B812 /* ChatView.swift in Sources */,
 				6D01267BEF43773E69F79B38 /* CitadelSendable.swift in Sources */,
 				CAF59641FB264ADF3D7DDB24 /* ContentView.swift in Sources */,
+				D57254A712E9F497F78ADB2D /* CustomCommand.swift in Sources */,
 				DBBD40D0A01ACE0B4A428C3D /* KeychainService.swift in Sources */,
 				F7FFE932732514BA515ABCC6 /* SSHConnectionService.swift in Sources */,
 				9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */,
 				EAECA49CFC10428219856EB5 /* ServerFormView.swift in Sources */,
 				3794FC00A48CD13A730C2078 /* ServerListView.swift in Sources */,
 				FA0D4D696FD6689294C4D38D /* ServerProfile.swift in Sources */,
+				5DB5B28FCCC96A12BDFEB2DC /* SlashCommandPalette.swift in Sources */,
 				79527B66B563372F69A263B5 /* Snippet.swift in Sources */,
 				73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */,
 				4E3043C0D8C41890C4552467 /* TmuxService.swift in Sources */,

@@ -11,6 +11,7 @@ struct ChatView: View {
     @State private var inputText = ""
     @State private var isAtBottom = true
     @State private var showSnippetAdd = false
+    @State private var showCommandPalette = false
     @FocusState private var inputFocused: Bool
 
     var body: some View {
@@ -29,6 +30,11 @@ struct ChatView: View {
         .onAppear { inputFocused = true }
         .sheet(isPresented: $showSnippetAdd) {
             SnippetAddView()
+        }
+        .sheet(isPresented: $showCommandPalette) {
+            SlashCommandPalette { text in
+                session.sendLine(text)
+            }
         }
     }
 
@@ -97,10 +103,8 @@ struct ChatView: View {
 
     private var inputBar: some View {
         HStack(spacing: 8) {
-            // 슬래시 커맨드 버튼 (이슈 #9에서 구현)
             Button("/") {
-                inputText = "/"
-                inputFocused = true
+                showCommandPalette = true
             }
             .font(.system(.body, design: .monospaced).bold())
             .foregroundStyle(.secondary)

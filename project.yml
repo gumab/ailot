@@ -1,0 +1,42 @@
+name: Ailot
+options:
+  bundleIdPrefix: com.gumab
+  deploymentTarget:
+    iOS: "17.0"
+  defaultConfig: Debug
+  xcodeVersion: "16"
+  swift: "6.0"
+
+packages:
+  Citadel:
+    url: https://github.com/orlandos-nl/Citadel
+    from: 0.9.2
+
+targets:
+  Ailot:
+    type: application
+    platform: iOS
+    sources:
+      - path: Ailot
+    resources:
+      - path: Ailot/Assets.xcassets
+    info:
+      path: Ailot/Info.plist
+      properties:
+        CFBundleDisplayName: Ailot
+        CFBundleShortVersionString: "1.0"
+        CFBundleVersion: "1"
+        UILaunchScreen:
+          UIColorName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.gumab.ailot
+        SWIFT_VERSION: "6.0"
+        IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+        DEVELOPMENT_TEAM: ""
+    dependencies:
+      - package: Citadel

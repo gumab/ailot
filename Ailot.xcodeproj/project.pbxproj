@@ -1,0 +1,503 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0A500535DBFC387AD78449D8 /* KoreanSafeTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */; };
+		0A707BF35140400725D4B812 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C5F935A8CD02EE78FAC13FF /* ChatView.swift */; };
+		191A6E0080CEF516C8681D29 /* Citadel in Frameworks */ = {isa = PBXBuildFile; productRef = BCABD21CB218D2C34CCAE8D2 /* Citadel */; };
+		2F8447C6DE420E85929CAAE7 /* ApprovalOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF9004708F7CE5B4455C50E8 /* ApprovalOverlayView.swift */; };
+		3794FC00A48CD13A730C2078 /* ServerListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3FBB06EF1B88A0D0D92124 /* ServerListView.swift */; };
+		46E639ADDAB97C8C194FE23B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A144F04A37ED36F9762FE305 /* Assets.xcassets */; };
+		48B20B3CFEC7BE8D9CDF88DA /* TmuxSessionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */; };
+		4E3043C0D8C41890C4552467 /* TmuxService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432D476AAAB9027F0EBB7078 /* TmuxService.swift */; };
+		5172906F3E1F357466AA1215 /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = 2EC311A6E987E373947831F5 /* SwiftTerm */; };
+		5DB5B28FCCC96A12BDFEB2DC /* SlashCommandPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55B5DC4DD72EC38E6C1E619B /* SlashCommandPalette.swift */; };
+		6D01267BEF43773E69F79B38 /* CitadelSendable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85748A5DD8B55CB3C7203FC1 /* CitadelSendable.swift */; };
+		73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */; };
+		79527B66B563372F69A263B5 /* Snippet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F01BD178A2E00196DDCC539 /* Snippet.swift */; };
+		85FD8236B9BE7DEDA42840C1 /* TmuxTerminalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */; };
+		9CAA60BE1DD88B3BE0393DA9 /* AilotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15B368B25894C2C563745168 /* AilotApp.swift */; };
+		9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */; };
+		A4385D15DE92E29C40C41F01 /* ANSIStripper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB99320AE8C067736F4575B /* ANSIStripper.swift */; };
+		B0EFCEBEB4E72F9F1DBF0E98 /* ApprovalDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15A262C3D77C22DA51138AE8 /* ApprovalDetector.swift */; };
+		CAF59641FB264ADF3D7DDB24 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F729D2E9093A28FF95940E3 /* ContentView.swift */; };
+		D57254A712E9F497F78ADB2D /* CustomCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = C668B5F8E0978B611747FDF6 /* CustomCommand.swift */; };
+		DBBD40D0A01ACE0B4A428C3D /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FDAA01724018C7CC90886EC /* KeychainService.swift */; };
+		EAECA49CFC10428219856EB5 /* ServerFormView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50544110148D95544C929645 /* ServerFormView.swift */; };
+		F7FFE932732514BA515ABCC6 /* SSHConnectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 792EBAD67C38AC6EC9B71864 /* SSHConnectionService.swift */; };
+		FA0D4D696FD6689294C4D38D /* ServerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D50A1C2E42FF3C2279CDFF7 /* ServerProfile.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		04602557D219403E74BBF61D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		15A262C3D77C22DA51138AE8 /* ApprovalDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApprovalDetector.swift; sourceTree = "<group>"; };
+		15B368B25894C2C563745168 /* AilotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AilotApp.swift; sourceTree = "<group>"; };
+		1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxTerminalView.swift; sourceTree = "<group>"; };
+		1F01BD178A2E00196DDCC539 /* Snippet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snippet.swift; sourceTree = "<group>"; };
+		203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoreanSafeTextField.swift; sourceTree = "<group>"; };
+		338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConnectionView.swift; sourceTree = "<group>"; };
+		3D50A1C2E42FF3C2279CDFF7 /* ServerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerProfile.swift; sourceTree = "<group>"; };
+		432D476AAAB9027F0EBB7078 /* TmuxService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxService.swift; sourceTree = "<group>"; };
+		4E3FBB06EF1B88A0D0D92124 /* ServerListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerListView.swift; sourceTree = "<group>"; };
+		50544110148D95544C929645 /* ServerFormView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerFormView.swift; sourceTree = "<group>"; };
+		55B5DC4DD72EC38E6C1E619B /* SlashCommandPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlashCommandPalette.swift; sourceTree = "<group>"; };
+		6C5F935A8CD02EE78FAC13FF /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		6E8F699ED33B9ABF9B4CB556 /* Ailot.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Ailot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		792EBAD67C38AC6EC9B71864 /* SSHConnectionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSHConnectionService.swift; sourceTree = "<group>"; };
+		7CB99320AE8C067736F4575B /* ANSIStripper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ANSIStripper.swift; sourceTree = "<group>"; };
+		85748A5DD8B55CB3C7203FC1 /* CitadelSendable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitadelSendable.swift; sourceTree = "<group>"; };
+		8F729D2E9093A28FF95940E3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8FDAA01724018C7CC90886EC /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftTermView.swift; sourceTree = "<group>"; };
+		A144F04A37ED36F9762FE305 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxSessionListView.swift; sourceTree = "<group>"; };
+		C668B5F8E0978B611747FDF6 /* CustomCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCommand.swift; sourceTree = "<group>"; };
+		DF9004708F7CE5B4455C50E8 /* ApprovalOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApprovalOverlayView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5720B54CAC17427C358D45FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				191A6E0080CEF516C8681D29 /* Citadel in Frameworks */,
+				5172906F3E1F357466AA1215 /* SwiftTerm in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1F68F9D01052827B09AA828B /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C668B5F8E0978B611747FDF6 /* CustomCommand.swift */,
+				3D50A1C2E42FF3C2279CDFF7 /* ServerProfile.swift */,
+				1F01BD178A2E00196DDCC539 /* Snippet.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		387B28F0AE57A15E9CE6956E /* Ailot */ = {
+			isa = PBXGroup;
+			children = (
+				15B368B25894C2C563745168 /* AilotApp.swift */,
+				A144F04A37ED36F9762FE305 /* Assets.xcassets */,
+				8F729D2E9093A28FF95940E3 /* ContentView.swift */,
+				04602557D219403E74BBF61D /* Info.plist */,
+				F9B7541BD3ECF5B8917AC3AA /* Extensions */,
+				1F68F9D01052827B09AA828B /* Models */,
+				50B176CB495038B8F228EE2E /* Services */,
+				BDC6258278E6C32E1B85CA35 /* Views */,
+			);
+			path = Ailot;
+			sourceTree = "<group>";
+		};
+		49C23EB03E4F47B72B7A7E02 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				7CB99320AE8C067736F4575B /* ANSIStripper.swift */,
+				DF9004708F7CE5B4455C50E8 /* ApprovalOverlayView.swift */,
+				6C5F935A8CD02EE78FAC13FF /* ChatView.swift */,
+				203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */,
+				90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		50B176CB495038B8F228EE2E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				15A262C3D77C22DA51138AE8 /* ApprovalDetector.swift */,
+				8FDAA01724018C7CC90886EC /* KeychainService.swift */,
+				792EBAD67C38AC6EC9B71864 /* SSHConnectionService.swift */,
+				432D476AAAB9027F0EBB7078 /* TmuxService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		586E89C9FE7914D36B99109D /* Servers */ = {
+			isa = PBXGroup;
+			children = (
+				338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */,
+				50544110148D95544C929645 /* ServerFormView.swift */,
+				4E3FBB06EF1B88A0D0D92124 /* ServerListView.swift */,
+			);
+			path = Servers;
+			sourceTree = "<group>";
+		};
+		5C5809342ED924EB27E70FFF /* Tmux */ = {
+			isa = PBXGroup;
+			children = (
+				A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */,
+				1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */,
+			);
+			path = Tmux;
+			sourceTree = "<group>";
+		};
+		A7462BA79DB7CADE6C087F06 = {
+			isa = PBXGroup;
+			children = (
+				387B28F0AE57A15E9CE6956E /* Ailot */,
+				E9B2440F9E9A12B0B32B1A79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BDC6258278E6C32E1B85CA35 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				49C23EB03E4F47B72B7A7E02 /* Chat */,
+				F5AB05B707665489FAE61C5C /* Commands */,
+				586E89C9FE7914D36B99109D /* Servers */,
+				5C5809342ED924EB27E70FFF /* Tmux */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		E9B2440F9E9A12B0B32B1A79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6E8F699ED33B9ABF9B4CB556 /* Ailot.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F5AB05B707665489FAE61C5C /* Commands */ = {
+			isa = PBXGroup;
+			children = (
+				55B5DC4DD72EC38E6C1E619B /* SlashCommandPalette.swift */,
+			);
+			path = Commands;
+			sourceTree = "<group>";
+		};
+		F9B7541BD3ECF5B8917AC3AA /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				85748A5DD8B55CB3C7203FC1 /* CitadelSendable.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		745FD2280EE7EB7844BFDA4B /* Ailot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DED4F0758BF30476C5954A21 /* Build configuration list for PBXNativeTarget "Ailot" */;
+			buildPhases = (
+				4B4E23F2792CD78D88A92D23 /* Sources */,
+				EEE8F561EB399511BD102BB7 /* Resources */,
+				5720B54CAC17427C358D45FC /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Ailot;
+			packageProductDependencies = (
+				BCABD21CB218D2C34CCAE8D2 /* Citadel */,
+				2EC311A6E987E373947831F5 /* SwiftTerm */,
+			);
+			productName = Ailot;
+			productReference = 6E8F699ED33B9ABF9B4CB556 /* Ailot.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		523CC2EC2F732AA0DE859502 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					745FD2280EE7EB7844BFDA4B = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 35651FD9A1755D17AD99B646 /* Build configuration list for PBXProject "Ailot" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A7462BA79DB7CADE6C087F06;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				0B94EC312FB69F75757376B4 /* XCRemoteSwiftPackageReference "Citadel" */,
+				610AE106AC8C1A139ECAAF0D /* XCRemoteSwiftPackageReference "SwiftTerm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E9B2440F9E9A12B0B32B1A79 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				745FD2280EE7EB7844BFDA4B /* Ailot */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EEE8F561EB399511BD102BB7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46E639ADDAB97C8C194FE23B /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B4E23F2792CD78D88A92D23 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A4385D15DE92E29C40C41F01 /* ANSIStripper.swift in Sources */,
+				9CAA60BE1DD88B3BE0393DA9 /* AilotApp.swift in Sources */,
+				B0EFCEBEB4E72F9F1DBF0E98 /* ApprovalDetector.swift in Sources */,
+				2F8447C6DE420E85929CAAE7 /* ApprovalOverlayView.swift in Sources */,
+				0A707BF35140400725D4B812 /* ChatView.swift in Sources */,
+				6D01267BEF43773E69F79B38 /* CitadelSendable.swift in Sources */,
+				CAF59641FB264ADF3D7DDB24 /* ContentView.swift in Sources */,
+				D57254A712E9F497F78ADB2D /* CustomCommand.swift in Sources */,
+				DBBD40D0A01ACE0B4A428C3D /* KeychainService.swift in Sources */,
+				0A500535DBFC387AD78449D8 /* KoreanSafeTextField.swift in Sources */,
+				F7FFE932732514BA515ABCC6 /* SSHConnectionService.swift in Sources */,
+				9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */,
+				EAECA49CFC10428219856EB5 /* ServerFormView.swift in Sources */,
+				3794FC00A48CD13A730C2078 /* ServerListView.swift in Sources */,
+				FA0D4D696FD6689294C4D38D /* ServerProfile.swift in Sources */,
+				5DB5B28FCCC96A12BDFEB2DC /* SlashCommandPalette.swift in Sources */,
+				79527B66B563372F69A263B5 /* Snippet.swift in Sources */,
+				73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */,
+				4E3043C0D8C41890C4552467 /* TmuxService.swift in Sources */,
+				48B20B3CFEC7BE8D9CDF88DA /* TmuxSessionListView.swift in Sources */,
+				85FD8236B9BE7DEDA42840C1 /* TmuxTerminalView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D76474AD3FFCC7F61F00D8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		6FD9DB0DF86F526F4E6B0BD7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Ailot/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gumab.ailot;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		86AD69BE4A4EF3A93559056D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Ailot/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.gumab.ailot;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F88554C3F5DA4C2F92CC7F4F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		35651FD9A1755D17AD99B646 /* Build configuration list for PBXProject "Ailot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0D76474AD3FFCC7F61F00D8A /* Debug */,
+				F88554C3F5DA4C2F92CC7F4F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DED4F0758BF30476C5954A21 /* Build configuration list for PBXNativeTarget "Ailot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				86AD69BE4A4EF3A93559056D /* Debug */,
+				6FD9DB0DF86F526F4E6B0BD7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0B94EC312FB69F75757376B4 /* XCRemoteSwiftPackageReference "Citadel" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/orlandos-nl/Citadel";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.9.2;
+			};
+		};
+		610AE106AC8C1A139ECAAF0D /* XCRemoteSwiftPackageReference "SwiftTerm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/migueldeicaza/SwiftTerm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2EC311A6E987E373947831F5 /* SwiftTerm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 610AE106AC8C1A139ECAAF0D /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = SwiftTerm;
+		};
+		BCABD21CB218D2C34CCAE8D2 /* Citadel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0B94EC312FB69F75757376B4 /* XCRemoteSwiftPackageReference "Citadel" */;
+			productName = Citadel;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 523CC2EC2F732AA0DE859502 /* Project object */;
+}

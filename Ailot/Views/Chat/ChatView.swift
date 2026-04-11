@@ -9,11 +9,10 @@ struct ChatView: View {
     @Query(sort: \Snippet.sortOrder) private var snippets: [Snippet]
 
     @State private var inputText = ""
+    @State private var isComposing = false
     @State private var isAtBottom = true
     @State private var showSnippetAdd = false
     @State private var showCommandPalette = false
-    @FocusState private var inputFocused: Bool
-
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
@@ -27,7 +26,6 @@ struct ChatView: View {
             .toolbar { toolbarContent }
         }
         .preferredColorScheme(.dark)
-        .onAppear { inputFocused = true }
         .sheet(isPresented: $showSnippetAdd) {
             SnippetAddView()
         }
@@ -110,20 +108,19 @@ struct ChatView: View {
             .foregroundStyle(.secondary)
             .frame(width: 32)
 
-            TextField("메시지 입력...", text: $inputText, axis: .vertical)
-                .font(.system(.body, design: .monospaced))
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .lineLimit(1...4)
-                .focused($inputFocused)
-                .onSubmit { sendMessage() }
+            KoreanSafeTextField(
+                text: $inputText,
+                isComposing: $isComposing,
+                placeholder: "메시지 입력...",
+                onSend: sendMessage
+            )
 
             Button(action: sendMessage) {
                 Image(systemName: "paperplane.fill")
                     .foregroundStyle(.tint)
-                    .opacity(inputText.isEmpty ? 0.3 : 1.0)
+                    .opacity(inputText.isEmpty || isComposing ? 0.3 : 1.0)
             }
-            .disabled(inputText.isEmpty)
+            .disabled(inputText.isEmpty || isComposing)
         }
         .padding(.horizontal, 12)
         .padding(.vertical, 10)

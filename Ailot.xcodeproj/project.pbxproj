@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0A500535DBFC387AD78449D8 /* KoreanSafeTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */; };
 		0A707BF35140400725D4B812 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C5F935A8CD02EE78FAC13FF /* ChatView.swift */; };
 		191A6E0080CEF516C8681D29 /* Citadel in Frameworks */ = {isa = PBXBuildFile; productRef = BCABD21CB218D2C34CCAE8D2 /* Citadel */; };
 		3794FC00A48CD13A730C2078 /* ServerListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3FBB06EF1B88A0D0D92124 /* ServerListView.swift */; };
@@ -35,6 +36,7 @@
 		15B368B25894C2C563745168 /* AilotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AilotApp.swift; sourceTree = "<group>"; };
 		1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxTerminalView.swift; sourceTree = "<group>"; };
 		1F01BD178A2E00196DDCC539 /* Snippet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snippet.swift; sourceTree = "<group>"; };
+		203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KoreanSafeTextField.swift; sourceTree = "<group>"; };
 		338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerConnectionView.swift; sourceTree = "<group>"; };
 		3D50A1C2E42FF3C2279CDFF7 /* ServerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerProfile.swift; sourceTree = "<group>"; };
 		432D476AAAB9027F0EBB7078 /* TmuxService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxService.swift; sourceTree = "<group>"; };
@@ -97,6 +99,7 @@
 			children = (
 				7CB99320AE8C067736F4575B /* ANSIStripper.swift */,
 				6C5F935A8CD02EE78FAC13FF /* ChatView.swift */,
+				203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */,
 				90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */,
 			);
 			path = Chat;
@@ -258,6 +261,7 @@
 				CAF59641FB264ADF3D7DDB24 /* ContentView.swift in Sources */,
 				D57254A712E9F497F78ADB2D /* CustomCommand.swift in Sources */,
 				DBBD40D0A01ACE0B4A428C3D /* KeychainService.swift in Sources */,
+				0A500535DBFC387AD78449D8 /* KoreanSafeTextField.swift in Sources */,
 				F7FFE932732514BA515ABCC6 /* SSHConnectionService.swift in Sources */,
 				9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */,
 				EAECA49CFC10428219856EB5 /* ServerFormView.swift in Sources */,

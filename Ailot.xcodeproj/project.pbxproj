@@ -13,7 +13,9 @@
 		46E639ADDAB97C8C194FE23B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A144F04A37ED36F9762FE305 /* Assets.xcassets */; };
 		48B20B3CFEC7BE8D9CDF88DA /* TmuxSessionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */; };
 		4E3043C0D8C41890C4552467 /* TmuxService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 432D476AAAB9027F0EBB7078 /* TmuxService.swift */; };
+		5172906F3E1F357466AA1215 /* SwiftTerm in Frameworks */ = {isa = PBXBuildFile; productRef = 2EC311A6E987E373947831F5 /* SwiftTerm */; };
 		6D01267BEF43773E69F79B38 /* CitadelSendable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85748A5DD8B55CB3C7203FC1 /* CitadelSendable.swift */; };
+		73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */; };
 		85FD8236B9BE7DEDA42840C1 /* TmuxTerminalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */; };
 		9CAA60BE1DD88B3BE0393DA9 /* AilotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15B368B25894C2C563745168 /* AilotApp.swift */; };
 		9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */; };
@@ -41,6 +43,7 @@
 		85748A5DD8B55CB3C7203FC1 /* CitadelSendable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitadelSendable.swift; sourceTree = "<group>"; };
 		8F729D2E9093A28FF95940E3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		8FDAA01724018C7CC90886EC /* KeychainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainService.swift; sourceTree = "<group>"; };
+		90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftTermView.swift; sourceTree = "<group>"; };
 		A144F04A37ED36F9762FE305 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxSessionListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -51,6 +54,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				191A6E0080CEF516C8681D29 /* Citadel in Frameworks */,
+				5172906F3E1F357466AA1215 /* SwiftTerm in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -85,6 +89,7 @@
 			children = (
 				7CB99320AE8C067736F4575B /* ANSIStripper.swift */,
 				6C5F935A8CD02EE78FAC13FF /* ChatView.swift */,
+				90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */,
 			);
 			path = Chat;
 			sourceTree = "<group>";
@@ -170,6 +175,7 @@
 			name = Ailot;
 			packageProductDependencies = (
 				BCABD21CB218D2C34CCAE8D2 /* Citadel */,
+				2EC311A6E987E373947831F5 /* SwiftTerm */,
 			);
 			productName = Ailot;
 			productReference = 6E8F699ED33B9ABF9B4CB556 /* Ailot.app */;
@@ -200,6 +206,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				0B94EC312FB69F75757376B4 /* XCRemoteSwiftPackageReference "Citadel" */,
+				610AE106AC8C1A139ECAAF0D /* XCRemoteSwiftPackageReference "SwiftTerm" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = E9B2440F9E9A12B0B32B1A79 /* Products */;
@@ -238,6 +245,7 @@
 				EAECA49CFC10428219856EB5 /* ServerFormView.swift in Sources */,
 				3794FC00A48CD13A730C2078 /* ServerListView.swift in Sources */,
 				FA0D4D696FD6689294C4D38D /* ServerProfile.swift in Sources */,
+				73C4FCC79F595A16716B8781 /* SwiftTermView.swift in Sources */,
 				4E3043C0D8C41890C4552467 /* TmuxService.swift in Sources */,
 				48B20B3CFEC7BE8D9CDF88DA /* TmuxSessionListView.swift in Sources */,
 				85FD8236B9BE7DEDA42840C1 /* TmuxTerminalView.swift in Sources */,
@@ -436,9 +444,22 @@
 				minimumVersion = 0.9.2;
 			};
 		};
+		610AE106AC8C1A139ECAAF0D /* XCRemoteSwiftPackageReference "SwiftTerm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/migueldeicaza/SwiftTerm";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.13.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		2EC311A6E987E373947831F5 /* SwiftTerm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 610AE106AC8C1A139ECAAF0D /* XCRemoteSwiftPackageReference "SwiftTerm" */;
+			productName = SwiftTerm;
+		};
 		BCABD21CB218D2C34CCAE8D2 /* Citadel */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 0B94EC312FB69F75757376B4 /* XCRemoteSwiftPackageReference "Citadel" */;

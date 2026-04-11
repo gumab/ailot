@@ -9,10 +9,6 @@ struct ChatView: View {
     @State private var isAtBottom = true
     @FocusState private var inputFocused: Bool
 
-    private var outputText: String {
-        ANSIStripper.strip(session.outputBuffer)
-    }
-
     var body: some View {
         NavigationStack {
             VStack(spacing: 0) {
@@ -29,38 +25,14 @@ struct ChatView: View {
         .onAppear { inputFocused = true }
     }
 
-    // MARK: - 출력 영역
+    // MARK: - 출력 영역 (SwiftTerm ANSI 렌더링)
 
     private var outputArea: some View {
-        ScrollViewReader { proxy in
-            ScrollView {
-                Text(outputText)
-                    .font(.system(.footnote, design: .monospaced))
-                    .foregroundStyle(.green)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(.horizontal, 12)
-                    .padding(.vertical, 8)
-                    .textSelection(.enabled)
-
-                // 자동 스크롤 앵커
-                Color.clear.frame(height: 1).id("bottom")
-            }
+        SwiftTermView(session: session)
             .background(Color.black)
             .simultaneousGesture(
                 DragGesture().onChanged { _ in isAtBottom = false }
             )
-            .onChange(of: session.outputBuffer) { _, _ in
-                if isAtBottom {
-                    withAnimation(.none) {
-                        proxy.scrollTo("bottom", anchor: .bottom)
-                    }
-                }
-            }
-            // 연결 직후 바닥으로
-            .onAppear {
-                proxy.scrollTo("bottom", anchor: .bottom)
-            }
-        }
     }
 
     // MARK: - 특수키 툴바

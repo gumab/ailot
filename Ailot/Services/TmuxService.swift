@@ -22,7 +22,8 @@ final class TmuxTerminalSession: ObservableObject {
     @Published private(set) var isActive = false
 
     /// 사용자 입력을 PTY stdin으로 전달하는 스트림
-    private var inputContinuation: AsyncStream<Data>.Continuation?
+    /// SwiftTermView의 Coordinator에서도 접근 가능하도록 internal
+    var inputContinuation: AsyncStream<Data>.Continuation?
     private var sessionTask: Task<Void, Never>?
 
     // MARK: - 시작 / 종료

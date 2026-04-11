@@ -8,24 +8,48 @@ struct ChatView: View {
     @Environment(\.modelContext) private var modelContext
     @Query(sort: \Snippet.sortOrder) private var snippets: [Snippet]
 
+    @StateObject private var approvalDetector = ApprovalDetector()
+
     @State private var inputText = ""
     @State private var isComposing = false
     @State private var isAtBottom = true
     @State private var showSnippetAdd = false
     @State private var showCommandPalette = false
+
     var body: some View {
         NavigationStack {
-            VStack(spacing: 0) {
-                outputArea
-                keyToolbar
-                inputBar
+            ZStack {
+                VStack(spacing: 0) {
+                    outputArea
+                    keyToolbar
+                    inputBar
+                }
+                // ignoresSafeArea(.keyboard) 제거 — SwiftUI 기본 키보드 회피 사용
+
+                // 승인 프롬프트 오버레이
+                if let prompt = approvalDetector.currentPrompt {
+                    ApprovalOverlayView(
+                        prompt: prompt,
+                        onChoice: { sendText in
+                            session.sendLine(sendText)
+                            approvalDetector.dismiss()
+                        },
+                        onDismiss: {
+                            approvalDetector.dismiss()
+                        }
+                    )
+                    .transition(.opacity.combined(with: .scale(scale: 0.95)))
+                    .animation(.easeOut(duration: 0.2), value: approvalDetector.currentPrompt != nil)
+                }
             }
-            // ignoresSafeArea(.keyboard) 제거 — SwiftUI 기본 키보드 회피 사용
             .navigationTitle("Claude Code")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar { toolbarContent }
         }
         .preferredColorScheme(.dark)
+        .onChange(of: session.outputBuffer) { _, newBuffer in
+            approvalDetector.update(outputBuffer: newBuffer)
+        }
         .sheet(isPresented: $showSnippetAdd) {
             SnippetAddView()
         }

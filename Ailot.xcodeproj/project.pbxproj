@@ -10,6 +10,7 @@
 		0A500535DBFC387AD78449D8 /* KoreanSafeTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */; };
 		0A707BF35140400725D4B812 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C5F935A8CD02EE78FAC13FF /* ChatView.swift */; };
 		191A6E0080CEF516C8681D29 /* Citadel in Frameworks */ = {isa = PBXBuildFile; productRef = BCABD21CB218D2C34CCAE8D2 /* Citadel */; };
+		2F8447C6DE420E85929CAAE7 /* ApprovalOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF9004708F7CE5B4455C50E8 /* ApprovalOverlayView.swift */; };
 		3794FC00A48CD13A730C2078 /* ServerListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3FBB06EF1B88A0D0D92124 /* ServerListView.swift */; };
 		46E639ADDAB97C8C194FE23B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A144F04A37ED36F9762FE305 /* Assets.xcassets */; };
 		48B20B3CFEC7BE8D9CDF88DA /* TmuxSessionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */; };
@@ -23,6 +24,7 @@
 		9CAA60BE1DD88B3BE0393DA9 /* AilotApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15B368B25894C2C563745168 /* AilotApp.swift */; };
 		9DE8CFCFE15A47B5B91DDDFC /* ServerConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 338441DF02AAD4C21295B6BF /* ServerConnectionView.swift */; };
 		A4385D15DE92E29C40C41F01 /* ANSIStripper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7CB99320AE8C067736F4575B /* ANSIStripper.swift */; };
+		B0EFCEBEB4E72F9F1DBF0E98 /* ApprovalDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15A262C3D77C22DA51138AE8 /* ApprovalDetector.swift */; };
 		CAF59641FB264ADF3D7DDB24 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F729D2E9093A28FF95940E3 /* ContentView.swift */; };
 		D57254A712E9F497F78ADB2D /* CustomCommand.swift in Sources */ = {isa = PBXBuildFile; fileRef = C668B5F8E0978B611747FDF6 /* CustomCommand.swift */; };
 		DBBD40D0A01ACE0B4A428C3D /* KeychainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FDAA01724018C7CC90886EC /* KeychainService.swift */; };
@@ -33,6 +35,7 @@
 
 /* Begin PBXFileReference section */
 		04602557D219403E74BBF61D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		15A262C3D77C22DA51138AE8 /* ApprovalDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApprovalDetector.swift; sourceTree = "<group>"; };
 		15B368B25894C2C563745168 /* AilotApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AilotApp.swift; sourceTree = "<group>"; };
 		1A1A2D3D597F2022EA952F17 /* TmuxTerminalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxTerminalView.swift; sourceTree = "<group>"; };
 		1F01BD178A2E00196DDCC539 /* Snippet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Snippet.swift; sourceTree = "<group>"; };
@@ -54,6 +57,7 @@
 		A144F04A37ED36F9762FE305 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A97DBB50B3227E3DB9AA3E01 /* TmuxSessionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmuxSessionListView.swift; sourceTree = "<group>"; };
 		C668B5F8E0978B611747FDF6 /* CustomCommand.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomCommand.swift; sourceTree = "<group>"; };
+		DF9004708F7CE5B4455C50E8 /* ApprovalOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApprovalOverlayView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -98,6 +102,7 @@
 			isa = PBXGroup;
 			children = (
 				7CB99320AE8C067736F4575B /* ANSIStripper.swift */,
+				DF9004708F7CE5B4455C50E8 /* ApprovalOverlayView.swift */,
 				6C5F935A8CD02EE78FAC13FF /* ChatView.swift */,
 				203411FEEA9B55ACE3E10D21 /* KoreanSafeTextField.swift */,
 				90FDAB97DEEB656E66A94F1F /* SwiftTermView.swift */,
@@ -108,6 +113,7 @@
 		50B176CB495038B8F228EE2E /* Services */ = {
 			isa = PBXGroup;
 			children = (
+				15A262C3D77C22DA51138AE8 /* ApprovalDetector.swift */,
 				8FDAA01724018C7CC90886EC /* KeychainService.swift */,
 				792EBAD67C38AC6EC9B71864 /* SSHConnectionService.swift */,
 				432D476AAAB9027F0EBB7078 /* TmuxService.swift */,
@@ -256,6 +262,8 @@
 			files = (
 				A4385D15DE92E29C40C41F01 /* ANSIStripper.swift in Sources */,
 				9CAA60BE1DD88B3BE0393DA9 /* AilotApp.swift in Sources */,
+				B0EFCEBEB4E72F9F1DBF0E98 /* ApprovalDetector.swift in Sources */,
+				2F8447C6DE420E85929CAAE7 /* ApprovalOverlayView.swift in Sources */,
 				0A707BF35140400725D4B812 /* ChatView.swift in Sources */,
 				6D01267BEF43773E69F79B38 /* CitadelSendable.swift in Sources */,
 				CAF59641FB264ADF3D7DDB24 /* ContentView.swift in Sources */,
